@@ -1,0 +1,70 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "name": "Graduation year consistent across records",
+      "status": "unclear",
+      "evidenceRefs": ["EV-01", "EV-02"]
+    },
+    {
+      "id": "REQ-02",
+      "name": "Project proposal attached and readable",
+      "status": "met",
+      "evidenceRefs": ["EV-03"]
+    },
+    {
+      "id": "REQ-03",
+      "name": "Reference letter attached",
+      "status": "missing",
+      "evidenceRefs": []
+    }
+  ],
+  "missingItems": [
+    { "requirementId": "REQ-03", "item": "Reference letter" }
+  ],
+  "followUpQuestions": [
+    {
+      "requirementId": "REQ-01",
+      "question": "The form lists graduation in 2027 but the transcript says 2028. Which year is correct?",
+      "fileRefs": ["form", "file_01"]
+    },
+    {
+      "requirementId": "REQ-03",
+      "question": "Please upload the reference letter.",
+      "fileRefs": []
+    }
+  ],
+  "riskFlags": [
+    {
+      "type": "conflict",
+      "requirementId": "REQ-01",
+      "detail": "Graduation year differs: form = 2027, transcript = 2028",
+      "fileRefs": ["form", "file_01"]
+    }
+  ],
+  "reviewStatus": "pending_human_review",
+  "reviewerNote": "",
+  "evidence": [
+    {
+      "id": "EV-01",
+      "requirementId": "REQ-01",
+      "fileRef": "form",
+      "location": "field: form_graduation_year",
+      "excerpt": "2027"
+    },
+    {
+      "id": "EV-02",
+      "requirementId": "REQ-01",
+      "fileRef": "file_01",
+      "location": "<fill in from your run>",
+      "excerpt": "<fill in from your run, should read 2028>"
+    },
+    {
+      "id": "EV-03",
+      "requirementId": "REQ-02",
+      "fileRef": "file_02",
+      "location": "<fill in from your run>",
+      "excerpt": "<fill in from your run>"
+    }
+  ]
+}
